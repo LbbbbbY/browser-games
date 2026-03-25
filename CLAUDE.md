@@ -16,7 +16,14 @@ open shooter.html     # Neon Shooter
 ## Git & GitHub
 
 Remote: https://github.com/LbbbbbY/browser-games
-Always commit with conventional style (`feat:`, `fix:`, `refactor:`, etc.) and push after completing any meaningful change.
+
+**After every meaningful change, commit and push immediately.** Never leave completed work uncommitted. This ensures we can always revert to a working state.
+
+Use conventional commit style:
+- `feat:` — new feature or behaviour
+- `fix:` — bug fix
+- `refactor:` — restructuring without behaviour change
+- `docs:` — documentation only
 
 ```bash
 git add <file>
