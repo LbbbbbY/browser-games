@@ -1,0 +1,14 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Claude Code internals
+.claude/
+
+# Editor files
+*.swp
+*.swo
+*~
+.idea/
+.vscode/
